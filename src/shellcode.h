@@ -11,6 +11,8 @@
 #define SHELLCODE_RETURN "\x81\xc7\xe0\x08\x81\xe8\x00\x00"
 #elif defined(__sparc__) && defined(__arch64__)
 #define SHELLCODE_RETURN "\x9d\xe3\xbf\x40\x81\xcf\xe0\x08\x01\x00\x00\x00"
+#elif defined(__aarch64__)
+#define SHELLCODE_RETURN "\xc0\x03\x5f\xd6"
 #elif defined(__arm__) && !defined(__arch64__)
 #define SHELLCODE_RETURN "\x1e\xff\x2f\xe1"
 #else
